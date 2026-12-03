@@ -60,7 +60,7 @@ RUN floors="golang.org/x/net@v0.62.0 golang.org/x/crypto@v0.56.0 golang.org/x/te
 #   update-vendor.sh's scratch GOPATH (a read-only module cache); vendor/ is what the build uses.
 
 # --- apt CVE dist-upgrade closure + runtime packages (offline dpkg install) -------------------------------------------
-FROM ubuntu:24.04@sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289 AS debvendor
+FROM ubuntu:24.04@sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2 AS debvendor
 ENV DEBIAN_FRONTEND=noninteractive
 RUN apt-get update && \
     apt-get -y --download-only --no-install-recommends dist-upgrade && \

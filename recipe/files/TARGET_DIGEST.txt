@@ -1,6 +1,6 @@
-image_manifest_digest=sha256:3ea46dadf267b666e6118ed0d334b5d1c624bee7b3b0f029d918da7afba4a438
-config_digest=sha256:522d6ba917d071501179cfa69d6273371b529d2bbb94f53aed4ef80dcc521617
-tag=readystack/kubescheduler:v1.36.6-CE-ubuntu24.04-r6
+image_manifest_digest=sha256:a8896b19bfd71c9ee656074b71ac68a8ab7b72516283e4e866994a9892171ca8
+config_digest=sha256:66806ad17991f4ff3f0852c5be1c9a14e7318677e2e503d7c5f48c3532d43783
+tag=readystack/kubescheduler:v1.36.6-CE-ubuntu24.04-r7
 probe_port=10259
 probe_path=/
 probe_timeout=180

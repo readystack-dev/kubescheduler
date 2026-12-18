@@ -1,6 +1,6 @@
-# Build kit for `readystack/kubescheduler:v1.36.6-CE-ubuntu24.04-r9`
+# Build kit for `readystack/kubescheduler:v1.36.6-CE-ubuntu24.04-r10`
 
-This archive rebuilds the linux/amd64 image `readystack/kubescheduler:v1.36.6-CE-ubuntu24.04-r9` from its own contents, with the network off, and checks the result against the image digest ReadyStack published, `sha256:98acc0f21ce827d80c25b1efb0f5b2421644ab14b8ed1ca7ea586d821c068f4c` (also in `TARGET_DIGEST.txt`). It holds everything the build needs, not the image itself.
+This archive rebuilds the linux/amd64 image `readystack/kubescheduler:v1.36.6-CE-ubuntu24.04-r10` from its own contents, with the network off, and checks the result against the image digest ReadyStack published, `sha256:ed82b96a3b57df9290faa84f48c2647801fd46cad2014f9c47cd89da4cccf850` (also in `TARGET_DIGEST.txt`). It holds everything the build needs, not the image itself.
 
 Every release of this kit, its recipe and its defect issues are published at https://github.com/readystack-dev/kubescheduler; the product page is https://readystack.dev/products/kubescheduler.
 
@@ -9,8 +9,8 @@ Every release of this kit, its recipe and its defect issues are published at htt
 You need linux/amd64 Docker with `buildx` 0.30 or later, `jq` and `tar` (docs/REBUILD.md lists the rest, if any, and the hardware ReadyStack used).
 
 ```
-tar -xpzf ReadyStack-kubescheduler-v1.36.6-CE-ubuntu24.04-r9.tar.gz    # -p keeps each file's mode
-cd v1.36.6-CE-ubuntu24.04-r9
+tar -xpzf ReadyStack-kubescheduler-v1.36.6-CE-ubuntu24.04-r10.tar.gz    # -p keeps each file's mode
+cd v1.36.6-CE-ubuntu24.04-r10
 ./BUILD_OFFLINE.sh            # builds with the network off, from this archive alone
 ./VERIFY_OFFLINE.sh           # compares the rebuilt digest with the published one, then checks the image
 ```
@@ -25,8 +25,8 @@ ReadyStack signs this archive's `rebuild.json` with its release key once the fin
 
 ```
 curl -fsSLo ../cosign.pub https://readystack.dev/keys/cosign.pub
-curl -fsSLo ../ReadyStack-kubescheduler-v1.36.6-CE-ubuntu24.04-r9.rebuild.json.sigstore https://readystack.dev/api/kit/kubescheduler/v1.36.6-CE-ubuntu24.04-r9/files/ReadyStack-kubescheduler-v1.36.6-CE-ubuntu24.04-r9.rebuild.json.sigstore
-python3 docs/rebuild-bundle/rebuild_bundle.py validate . --key ../cosign.pub --signature ../ReadyStack-kubescheduler-v1.36.6-CE-ubuntu24.04-r9.rebuild.json.sigstore
+curl -fsSLo ../ReadyStack-kubescheduler-v1.36.6-CE-ubuntu24.04-r10.rebuild.json.sigstore https://readystack.dev/api/kit/kubescheduler/v1.36.6-CE-ubuntu24.04-r10/files/ReadyStack-kubescheduler-v1.36.6-CE-ubuntu24.04-r10.rebuild.json.sigstore
+python3 docs/rebuild-bundle/rebuild_bundle.py validate . --key ../cosign.pub --signature ../ReadyStack-kubescheduler-v1.36.6-CE-ubuntu24.04-r10.rebuild.json.sigstore
 ```
 
 `validate` needs Python 3 and cosign. Without building anything it checks the signature over `rebuild.json`, every file's checksum, the tree hash over every file's path, mode and content, each base image layout's digest and the builder archive. `verify`, with the same arguments, also rebuilds with the builder's network egress blocked and exits 0 only when the rebuilt digest is the published one (docs/REBUILD.md).

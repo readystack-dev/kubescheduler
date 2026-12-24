@@ -1,4 +1,4 @@
-# Provenance — kube-scheduler (`v1.36.6-CE-ubuntu24.04-r10`)
+# Provenance — kube-scheduler (`v1.36.6-CE-ubuntu24.04-r11`)
 
 Every item below is copied from a record in this archive; the record is named in brackets.
 
@@ -13,18 +13,18 @@ Every item below is copied from a record in this archive; the record is named in
 
 - Method: `source-rebuild-go`; base image `ubuntu:24.04`
 - Compiled with `--network=none` from vendored source, dependencies and base images; BuildKit pinned to `moby/buildkit:v0.31.2` (shipped in `toolchain/`).
-- SOURCE_DATE_EPOCH: `1797617054` [`SOURCE_DATE_EPOCH.txt`]
+- SOURCE_DATE_EPOCH: `1798106677` [`SOURCE_DATE_EPOCH.txt`]
 - Frozen inputs: [`docs/provenance/FREEZE_MANIFEST.json`], build recipe: [`docs/provenance/BUILD_RECIPE.json`].
 
 ## Output
 
-- Published image: `readystack/kubescheduler:v1.36.6-CE-ubuntu24.04-r10` — index digest `sha256:822b844e1fe59f97813a6d85514452a097b1ff748745676367e65828655157a1` [`docs/provenance/LOCKED_DIGEST.txt`]
-- linux/amd64 image digest `sha256:ed82b96a3b57df9290faa84f48c2647801fd46cad2014f9c47cd89da4cccf850` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
+- Published image: `readystack/kubescheduler:v1.36.6-CE-ubuntu24.04-r11` — index digest `sha256:ca74282cda96be05f3ed31ddfcf301f0b84d8790fff6c4c529b0ed070023a9c4` [`docs/provenance/LOCKED_DIGEST.txt`]
+- linux/amd64 image digest `sha256:0b444d1d934915766c9d61fd69e2e0d6c87bf3c9d50ecf64b3a001caa32d04d7` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
 
 ## Attestations and signature
 
 - SBOM + SLSA provenance attached to the image: attached: an SPDX SBOM and SLSA v1 provenance [`docs/provenance/SCOUT_VERDICT.json`]
-- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/kubescheduler:v1.36.6-CE-ubuntu24.04-r10`
+- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/kubescheduler:v1.36.6-CE-ubuntu24.04-r11`
 
 ## Pinned inputs, and why
 
@@ -32,5 +32,5 @@ Every item below is copied from a record in this archive; the record is named in
 
 ## Build trail
 
-- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-kubescheduler-v1.36.6-CE-ubuntu24.04-r10.trail.json`, published beside this archive and signed with the release key (`ReadyStack-kubescheduler-v1.36.6-CE-ubuntu24.04-r10.trail.json.sigstore`), and readable at https://readystack.dev/products/kubescheduler/trail/v1.36.6-CE-ubuntu24.04-r10.
+- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-kubescheduler-v1.36.6-CE-ubuntu24.04-r11.trail.json`, published beside this archive and signed with the release key (`ReadyStack-kubescheduler-v1.36.6-CE-ubuntu24.04-r11.trail.json.sigstore`), and readable at https://readystack.dev/products/kubescheduler/trail/v1.36.6-CE-ubuntu24.04-r11.
 
